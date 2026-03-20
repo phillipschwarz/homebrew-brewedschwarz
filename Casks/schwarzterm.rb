@@ -1,6 +1,6 @@
 cask "schwarzterm" do
-  version "1.0.1"
-  sha256 "aaffb59cdcd89efaad7104f8add61fb13f3f22174eab5d2ea5c09158ef27348f"
+  version "1.0.2"
+  sha256 "e324c20fc53644d61d132000bdebad1895ac34e1fc962fe25fdb8cb930f50854"
 
   url "https://github.com/phillipschwarz/schwarzterm/releases/download/v#{version}/schwarzterm.zip"
   name "schwarzterm"
